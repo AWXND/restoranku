@@ -15,7 +15,7 @@ return new class extends Migration
             $table->id();
             $table->string('cat_name')->unique();
             $table->string('description');
-            $tbale->softDeletes();
+            $table->softDeletes();
             $table->timestamps();
         });
     }

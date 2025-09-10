@@ -14,7 +14,7 @@ return new class extends Migration
         Schema::create('items', function (Blueprint $table) {
             $table->id();
             $table->string('name');
-            $table->sring('description');
+            $table->string('description');
             $table->decimal('price');
             $table->unsignedBigInteger('category_id');
             $table->string('img')->nullable();
